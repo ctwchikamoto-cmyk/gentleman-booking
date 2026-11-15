@@ -432,7 +432,7 @@ $("#resetBtn").onclick = () => {
 /* ===== 希望日（第一〜第三） ===== */
 (() => {
   const times = ["9時〜12時","12時〜15時","15時〜18時","上記以外で相談したい"];
-  const now = new Date(Date.now() + 9 * 3600e3); now.setUTCDate(now.getUTCDate() + 2);
+  const now = new Date(Date.now() + 9 * 3600e3);
   const min = now.toISOString().slice(0, 10);
   $("#dates").innerHTML = ["第一","第二","第三"].map((w, i) => `
     <label>作業日${w}希望 <small class="req">必須</small></label>
